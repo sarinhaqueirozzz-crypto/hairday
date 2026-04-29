@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #0f0f13;
+  color: #fff;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  padding: 40px;
+  align-items: start;
+}
+
+.form button[type="submit"] {
+  background: #d4a017;
+  color: black;
+}
+
+.section {
+  background: #1c1c1f;
+}
